@@ -257,7 +257,7 @@ html.sheet-open,html.sheet-open body{overflow:hidden}
     <div class="timer"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg><span class="stat-text"></span></div>
   </div>
   <div class="trust-wrap f1"><div class="trust-badge"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg><span class="trust-text"></span></div></div>
-  <div class="xmas-wrap f2"><span class="xmas-pill"></span></div>
+  <div class="xmas-wrap f2"></div>
   <div class="hero f2"><h1 class="hero-title"></h1><p class="hero-sub"></p></div>
   <div id="pills" class="pills f3"></div>
   <div class="f4" style="display:flex;flex-direction:column;gap:10px"><span class="section-label how-label"></span><div id="how-grid" class="how-grid"></div></div>
@@ -977,8 +977,8 @@ setTimeout(function(){send('early','timer')},5000)
   });
 
   // the Christmas pill is English and Spanish copy; the other languages keep the page as freecash's
-  var xp = $('.xmas-pill');
-  if (L.xmasPill) xp.textContent = L.xmasPill; else xp.className += ' hidden';
+  
+  
 
   
 
